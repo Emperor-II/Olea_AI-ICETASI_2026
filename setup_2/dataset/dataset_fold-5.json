@@ -1,0 +1,1674 @@
+[
+    {
+        "height"   : 1.30,
+        "perimeter": 3.50,
+        "base_perimeter": 3.70,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-11_18-15_mm.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 2.10,
+        "base_perimeter": 2.60,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-11_18-16_mm.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 4.60,
+        "base_perimeter": 4.70,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-11_18-29_mm.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 2.10,
+        "base_perimeter": 2.60,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-11_18-30_mm.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 3.70,
+        "base_perimeter": 4.60,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-11_18-31_mm.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 4.30,
+        "base_perimeter": 4.00,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-11_18-32_mm.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 3.70,
+        "base_perimeter": 4.60,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-11_18-33_mm.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 6.20,
+        "base_perimeter": 4.70,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-11_18-34_mm.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 3.70,
+        "base_perimeter": 4.50,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-11_18-34_02_mm.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 3.30,
+        "base_perimeter": 6.60,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-11_18-36_mm.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 6.20,
+        "base_perimeter": 4.70,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-11_18-37_mm.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 3.90,
+        "base_perimeter": 4.85,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-11_18-38_mm.jpg"
+    },
+    {
+        "height"   : 5.50,
+        "perimeter": 3.30,
+        "base_perimeter": 4.10,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-11_18-54_mk.05.jpg"
+    },
+    {
+        "height"   : 4.50,
+        "perimeter": 3.90,
+        "base_perimeter": 4.80,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-11_18-56_mk.05.jpg"
+    },
+    {
+        "height"   : 6.00,
+        "perimeter": 2.90,
+        "base_perimeter": 3.70,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-11_18-58_mk.05.jpg"
+    },
+    {
+        "height"   : 5.00,
+        "perimeter": 4.70,
+        "base_perimeter": 5.80,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-11_19-00_mk.05.jpg"
+    },
+    {
+        "height"   : 5.80,
+        "perimeter": 4.10,
+        "base_perimeter": 5.10,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-11_19-00-02_mk.05.jpg"
+    },
+    {
+        "height"   : 5.20,
+        "perimeter": 3.60,
+        "base_perimeter": 4.40,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-11_19-01_mk.05.jpg"
+    },
+    {
+        "height"   : 4.8,
+        "perimeter": 5.40,
+        "base_perimeter": 6.40,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-11_19-03_mk.05.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 3.08,
+        "base_perimeter": 2.90,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_08-25_n2515.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 3.14,
+        "base_perimeter": 2.62,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_08-28_n2515.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 2.31,
+        "base_perimeter": 2.10,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_08-34_n2515.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 2.61,
+        "base_perimeter": 2.85,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_08-45_n2515.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 2.21,
+        "base_perimeter": 2.25,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_08-50_n2515.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 2.37,
+        "base_perimeter": 2.61,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_08-53_n2515.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 2.71,
+        "base_perimeter": 2.92,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_08-58_n2515.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 2.28,
+        "base_perimeter": 2.39,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_08-59_n2515.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 1.67,
+        "base_perimeter": 1.72,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_09-56_n2515.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 1.74,
+        "base_perimeter": 1.35,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_10-00_n2515.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 2.34,
+        "base_perimeter": 2.01,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_10-04_n2515.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 2.55,
+        "base_perimeter": 2.97,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_10-08_n2515.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 2.99,
+        "base_perimeter": 1.58,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_10-16_n2515.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 4.02,
+        "base_perimeter": 2.90,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_10-20_n2515.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 5.18,
+        "base_perimeter": 3.13,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_10-23_n2515.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 2.28,
+        "base_perimeter": 2.87,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_10-27_n2515.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 3.27,
+        "base_perimeter": 2.15,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_10-31_n2515.jpg"
+    },
+    {
+        "height"   : 4.00,
+        "perimeter": 1.65,
+        "base_perimeter": 2.10,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-12_11-07_e2024042.jpg"
+    },
+    {
+        "height"   : 4.50,
+        "perimeter": 1.90,
+        "base_perimeter": 2.60,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-12_11-09_e2024042.jpg"
+    },
+    {
+        "height"   : 4.00,
+        "perimeter": 1.70,
+        "base_perimeter": 2.20,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-12_11-09-02_e2024042.jpg"
+    },
+    {
+        "height"   : 4.80,
+        "perimeter": 2.00,
+        "base_perimeter": 2.70,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-12_11-12_e2024042.jpg"
+    },
+    {
+        "height"   : 4.10,
+        "perimeter": 1.60,
+        "base_perimeter": 2.15,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-12_11-13_e2024042.jpg"
+    },
+    {
+        "height"   : 4.00,
+        "perimeter": 2.15,
+        "base_perimeter": 3.20,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-12_11-14_e2024042.jpg"
+    },
+    {
+        "height"   : 4.00,
+        "perimeter": 1.70,
+        "base_perimeter": 2.30,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-12_11-15_e2024042.jpg"
+    },
+    {
+        "height"   : 4.00,
+        "perimeter": 1.85,
+        "base_perimeter": 2.50,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-12_11-17_e2024042.jpg"
+    },
+    {
+        "height"   : 4.10,
+        "perimeter": 1.65,
+        "base_perimeter": 2.20,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-12_11-18_e2024042.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 3.60,
+        "base_perimeter": 3.10,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_11-46_gp.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 3.50,
+        "base_perimeter": 4.00,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_11-47_gp.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 4.00,
+        "base_perimeter": 3.20,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_11-48_gp.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 4.20,
+        "base_perimeter": 3.70,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_11-49_gp.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 4.70,
+        "base_perimeter": 3.20,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_11-51_gp.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 4.30,
+        "base_perimeter": 5.20,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_11-52_gp.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 4.30,
+        "base_perimeter": 5.00,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_11-53_gp.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 5.70,
+        "base_perimeter": 5.00,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_11-55_gp.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 4.20,
+        "base_perimeter": 3.70,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_11-56_gp.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 5.70,
+        "base_perimeter": 6.60,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_11-57_gp.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 4.50,
+        "base_perimeter": 5.30,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-12_11-58_gp.jpg"
+    },
+    {
+        "height"   : 0.00,
+        "perimeter": 8.50,
+        "base_perimeter": 6.50,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-13_12-14_em.png"
+    },
+    {
+        "height"   : 0.00,
+        "perimeter": 5.10,
+        "base_perimeter": 5.60,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-13_12-19_em.png"
+    },
+    {
+        "height"   : 0.00,
+        "perimeter": 2.60,
+        "base_perimeter": 7.00,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-13_14-46_em.png"
+    },
+    {
+        "height"   : 0.00,
+        "perimeter": 5.00,
+        "base_perimeter": 5.00,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-13_14-50_em.png"
+    },
+
+    {
+        "height"   : 0.85,
+        "perimeter": 1.1,
+        "base_perimeter": 2.6,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10004_zoom.jpeg"
+    },
+    {
+        "height"   : 0.85,
+        "perimeter": 1.1,
+        "base_perimeter": 2.6,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10001_zoom.jpeg"
+    }, 
+    {
+        "height"   : 0.85,
+        "perimeter": 1.1,
+        "base_perimeter": 2.6,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10003_zoom.jpeg"
+    },   
+    {
+        "height"   : 0.85,
+        "perimeter": 1.1,
+        "base_perimeter": 2.6,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10003.jpeg"
+    },
+    {
+        "height"   : 0.70,
+        "perimeter": 2.40,
+        "base_perimeter": 2.55,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10011.jpeg"
+    },
+    {
+        "height"   : 0.70,
+        "perimeter": 2.40,
+        "base_perimeter": 2.55,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10013.jpeg"
+    },
+    {
+        "height"   : 0.70,
+        "perimeter": 2.40,
+        "base_perimeter": 2.55,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10015.jpeg"
+    },
+    {
+        "height"   : 0.70,
+        "perimeter": 2.40,
+        "base_perimeter": 2.55,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10014_zoom.jpeg"
+    },
+    {
+        "height"   : 0.70,
+        "perimeter": 2.40,
+        "base_perimeter": 2.55,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10013_zoom.jpeg"
+    },
+    {
+        "height"   : 1.15,
+        "perimeter": 2.80,
+        "base_perimeter": 3.40,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10021.jpeg"
+    },
+    {
+        "height"   : 1.15,
+        "perimeter": 2.80,
+        "base_perimeter": 3.40,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10022.jpeg"
+    },
+    {
+        "height"   : 1.15,
+        "perimeter": 2.80,
+        "base_perimeter": 3.40,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10023.jpeg"
+    },
+    {
+        "height"   : 1.15,
+        "perimeter": 2.80,
+        "base_perimeter": 3.40,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10024.jpeg"
+    },
+    {
+        "height"   : 0.95,
+        "perimeter": 3.10,
+        "base_perimeter": 3.70,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10031.jpeg"
+    },
+    {
+        "height"   : 0.95,
+        "perimeter": 3.10,
+        "base_perimeter": 3.70,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10032.jpeg"
+    },
+    {
+        "height"   : 0.95,
+        "perimeter": 3.10,
+        "base_perimeter": 3.70,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10033.jpeg"
+    },
+    {
+        "height"   : 0.95,
+        "perimeter": 3.10,
+        "base_perimeter": 3.70,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10034.jpeg"
+    },
+    {
+        "height"   : 1.05,
+        "perimeter": 1.70,
+        "base_perimeter": 4.00,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10041.jpeg"
+    },
+    {
+        "height"   : 1.05,
+        "perimeter": 1.70,
+        "base_perimeter": 4.00,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10042.jpeg"
+    },
+    {
+        "height"   : 1.05,
+        "perimeter": 1.70,
+        "base_perimeter": 4.00,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10043.jpeg"
+    },
+    {
+        "height"   : 1.05,
+        "perimeter": 1.70,
+        "base_perimeter": 4.00,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10044.jpeg"
+    },
+    {
+        "height"   : 1.05,
+        "perimeter": 1.70,
+        "base_perimeter": 4.00,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10045_zoom.jpeg"
+    },
+    {
+        "height"   : 1.05,
+        "perimeter": 1.70,
+        "base_perimeter": 4.00,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10045.jpeg"
+    },
+    {
+        "height"   : 0.70,
+        "perimeter": 3.80,
+        "base_perimeter": 4.00,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10052.jpeg"
+    },
+    {
+        "height"   : 0.70,
+        "perimeter": 3.80,
+        "base_perimeter": 4.00,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10054.jpeg"
+    },
+    {
+        "height"   : 0.70,
+        "perimeter": 3.80,
+        "base_perimeter": 4.00,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10054_zoom.jpeg"
+    },
+    {
+        "height"   : 0.70,
+        "perimeter": 3.80,
+        "base_perimeter": 4.00,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10055_zoom.jpeg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 2.05,
+        "base_perimeter": 1.80,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2025-12-06_19-46_e2024099_zoom.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 10.53,
+        "base_perimeter": 7.34,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2025-12-07_10-51_e2024099_zoom.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 3.42,
+        "base_perimeter": 2.65,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2025-12-07_10-41_e2024099_zoom.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 2.03,
+        "base_perimeter": 1.95,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2025-12-07_10-43_e2024099_zoom.jpg"
+    },
+    {
+        "height"   : 9,
+        "perimeter": 14,
+        "base_perimeter": 20.4,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "1.JPG"
+    },
+    {
+        "height"   : 8.5,
+        "perimeter": 9.8,
+        "base_perimeter": 16.7,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "2.JPG"
+    },
+    {
+        "height"   : 6.8,
+        "perimeter": 9,
+        "base_perimeter": 15,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "3.JPG"
+    },
+    {
+        "height"   : 9.5,
+        "perimeter": 12.4,
+        "base_perimeter": 15,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "18.JPG"
+    },
+    {
+        "height"   : 6.50,
+        "perimeter": 11.50,
+        "base_perimeter": 16.20,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "21 (2).JPG"
+    },
+    {
+        "height"   : 7,
+        "perimeter": 12.5,
+        "base_perimeter": 19.5,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "22.JPG"
+    },
+    {
+        "height"   : 7.5,
+        "perimeter": 10.5,
+        "base_perimeter": 12,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "23.JPG"
+    },
+    {
+        "height"   : 9,
+        "perimeter": 10.9,
+        "base_perimeter": 15.2,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "24.JPG"
+    },
+    {
+        "height"   : 7.4,
+        "perimeter": 9.1,
+        "base_perimeter": 12,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "25.JPG"
+    },
+    {
+        "height"   : 6.7,
+        "perimeter": 9.8,
+        "base_perimeter": 10.5,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "224.JPG"
+    },
+    {
+        "height"   : 5.8,
+        "perimeter": 6.5,
+        "base_perimeter": 10.8,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "26.JPG"
+    },
+    {
+        "height"   : 7.0,
+        "perimeter": 9.1,
+        "base_perimeter": 13,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "31.JPG"
+    },
+    {
+        "height"   : 9.0,
+        "perimeter": 9.8,
+        "base_perimeter": 12.5,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "33.JPG"
+    },
+    {
+        "height"   : 7.0,
+        "perimeter": 10.3,
+        "base_perimeter": 10.3,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "34.JPG"
+    },
+    {
+        "height"   : 11,
+        "perimeter": 8.1,
+        "base_perimeter": 12.2,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "35.JPG"
+    },
+    {
+        "height"   : 7.5,
+        "perimeter": 9.7,
+        "base_perimeter": 12.5,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "36.JPG"
+    },
+    {
+        "height"   : 16,
+        "perimeter": 9.5,
+        "base_perimeter": 13,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "38.JPG"
+    },
+    {
+        "height"   : 16,
+        "perimeter": 9.5,
+        "base_perimeter": 14,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "39.JPG"
+    },
+    {
+        "height"   : 8.5,
+        "perimeter": 10.2,
+        "base_perimeter": 10.5,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "43.JPG"
+    },
+    {
+        "height"   : 17.5,
+        "perimeter": 9.15,
+        "base_perimeter": 12,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "46.JPG"
+    },
+    {
+        "height"   : 14,
+        "perimeter": 9.75,
+        "base_perimeter": 12.3,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "49.JPG"
+    },
+    {
+        "height"   : 10.5,
+        "perimeter": 8.5,
+        "base_perimeter": 11.67,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "50.JPG"
+    },
+    {
+        "height"   : 10.5,
+        "perimeter": 8.0,
+        "base_perimeter": 9.7,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "52.JPG"
+    },
+    {
+        "height"   : 10.0,
+        "perimeter": 9.0,
+        "base_perimeter": 11,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "54.JPG"
+    },
+    {
+        "height"   : 6.0,
+        "perimeter": 8.5,
+        "base_perimeter": 10.15,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "56.JPG"
+    },
+    {
+        "height"   : 9,
+        "perimeter": 9,
+        "base_perimeter": 14,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "74.JPG"
+    },
+    {
+        "height"   : 9.5,
+        "perimeter": 12.5,
+        "base_perimeter": 12.5,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "76.JPG"
+    },
+    {
+        "height"   : 9.00,
+        "perimeter": 5.10,
+        "base_perimeter": 7.50,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "282.JPG"
+    },  
+    {
+        "height"   : 8.00,
+        "perimeter": 7.10,
+        "base_perimeter": 9.00,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "229.JPG"
+    },
+    {
+        "height"   : 4.52,
+        "perimeter": 1.30,
+        "base_perimeter": 2.70,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-19_13-41_kt.jpg"
+    },
+    {
+        "height"   : 5.60,
+        "perimeter": 1.30,
+        "base_perimeter": 2.15,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-19_13-42_kt.jpg"
+    },
+    {
+        "height"   : 3.90,
+        "perimeter": 1.95,
+        "base_perimeter": 3.50,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-19_13-43_kt.jpg"
+    },
+    {
+        "height"   : 5.61,
+        "perimeter": 2.52,
+        "base_perimeter": 4.52,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-19_13-45_kt.jpg"
+    },
+    {
+        "height"   : 6.95,
+        "perimeter": 4.24,
+        "base_perimeter": 3.76,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-19_13-46_kt.jpg"
+    },
+    {
+        "height"   : 5.80,
+        "perimeter": 2.45,
+        "base_perimeter": 2.12,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-19_13-48_kt.jpg"
+    },
+    {
+        "height"   : 7.00,
+        "perimeter": 6.03,
+        "base_perimeter": 1.93,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-19_13-50_kt.jpg"
+    },
+    {
+        "height"   : 6.70,
+        "perimeter": 4.70,
+        "base_perimeter": 6.74,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-19_13-51_kt.jpg"
+    },
+    {
+        "height"   : 4.20,
+        "perimeter": 2.92,
+        "base_perimeter": 1.70,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-19_13-52_kt.jpg"
+    },
+    {
+        "height"   : 2.60,
+        "perimeter": 5.65,
+        "base_perimeter": 2.74,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-19_13-54_kt.jpg"
+    },
+    {
+        "height"   : 8.00,
+        "perimeter": 3.90,
+        "base_perimeter": 4.10,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-14_06-50_e2025017.jpg"
+    },
+    {
+        "height"   : 9.00,
+        "perimeter": 4.40,
+        "base_perimeter": 5.45,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-14_06-52_e2025017.jpg"
+    },
+    {
+        "height"   : 10.50,
+        "perimeter": 6.90,
+        "base_perimeter": 8.50,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-14_06-54_e2025017.jpg"
+    },
+    {
+        "height"   : 9.50,
+        "perimeter": 6.90,
+        "base_perimeter": 7.20,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-14_06-55_e2025017.jpg"
+    },
+    {
+        "height"   : 11.00,
+        "perimeter": 7.01,
+        "base_perimeter": 9.59,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-14_06-57_e2025017.jpg"
+    },
+    {
+        "height"   : 8.40,
+        "perimeter": 4.90,
+        "base_perimeter": 5.65,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-14_06-59_e2025017.jpg"
+    },
+    {
+        "height"   : 8.76,
+        "perimeter": 6.90,
+        "base_perimeter": 10.40,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-14_07-00_e2025017.jpg"
+    },
+    {
+        "height"   : 7.89,
+        "perimeter": 6.00,
+        "base_perimeter": 9.12,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-14_07-01_e2025017.jpg"
+    },
+    {
+        "height"   : 7.90,
+        "perimeter": 3.81,
+        "base_perimeter": 6.02,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-14_07-03_e2025017.jpg"
+    },
+    {
+        "height"   : 8.58,
+        "perimeter": 4.45,
+        "base_perimeter": 7.42,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-14_07-05_e2025017.jpg"
+    },
+    {
+        "height"   : 4.50,
+        "perimeter": 5.20,
+        "base_perimeter": 5.70,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-19_22-25_fs.jpg"
+    },
+    {
+        "height"   : 5.00,
+        "perimeter": 3.70,
+        "base_perimeter": 3.70,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-19_22-26_fs.jpg"
+    },
+    {
+        "height"   : 1.60,
+        "perimeter": 3.80,
+        "base_perimeter": 3.90,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-19_22-27_fs.jpg"
+    },
+    {
+        "height"   : 6.00,
+        "perimeter": 5.40,
+        "base_perimeter": 5.20,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-19_22-28_fs.jpg"
+    },
+    {
+        "height"   : 9.00,
+        "perimeter": 11.00,
+        "base_perimeter": 10.40,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-19_22-29_fs.jpg"
+    },
+    {
+        "height"   : 7.00,
+        "perimeter": 5.20,
+        "base_perimeter": 5.30,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-19_22-30_fs.jpg"
+    },
+    {
+        "height"   : 9.00,
+        "perimeter": 8.00,
+        "base_perimeter": 7.50,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-19_22-33_fs.jpg"
+    },
+    {
+        "height"   : 8.60,
+        "perimeter": 5.00,
+        "base_perimeter": 4.95,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-19_22-34_fs.jpg"
+    },
+    {
+        "height"   : 8.00,
+        "perimeter": 10.00,
+        "base_perimeter": 9.60,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-19_22-34-02_fs.jpg"
+    },
+    {
+        "height"   : 5.00,
+        "perimeter": 5.00,
+        "base_perimeter": 4.20,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-19_22-36_fs.jpg"
+    },
+    {
+        "height"   : 0.70,
+        "perimeter": 3.80,
+        "base_perimeter": 4.00,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10053.jpeg"
+    },
+    {
+        "height"   : 3.00,
+        "perimeter": 6.34,
+        "base_perimeter": 3.58,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-13_16-12_sd.jpeg"
+    },
+    {
+        "height"   : 3.00,
+        "perimeter": 5.67,
+        "base_perimeter": 2.35,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-13_16-14_sd.jpeg"
+    },
+    {
+        "height"   : 3.00,
+        "perimeter": 5.71,
+        "base_perimeter": 2.32,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-1-13_16-16_sd.jpeg"
+    },
+    {
+        "height"   : 5.50,
+        "perimeter": 7.50,
+        "base_perimeter": 9.50,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "104.JPG"
+    },
+    {
+        "height"   : 5.50,
+        "perimeter": 5.00,
+        "base_perimeter": 5.50,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "142.JPG"
+    },
+    {
+        "height"   : 8.00,
+        "perimeter": 7.45,
+        "base_perimeter": 11.40,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "160.JPG"
+    },
+    {
+        "height"   : 6.50,
+        "perimeter": 7.00,
+        "base_perimeter": 8.00,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "182.JPG"
+    },
+    {
+        "height"   : 6.00,
+        "perimeter": 8.20,
+        "base_perimeter": 12.10,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "198.JPG"
+    },
+    {
+        "height"   : 5.90,
+        "perimeter": 7.50,
+        "base_perimeter": 8.80,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "199.JPG"
+    },
+    {
+        "height"   : 5.00,
+        "perimeter": 5.40,
+        "base_perimeter": 8.20,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "202.JPG"
+    },
+    {
+        "height"   : 6.00,
+        "perimeter": 4.60,
+        "base_perimeter": 5.50,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "206.JPG"
+    },
+    {
+        "height"   : 6.50,
+        "perimeter": 6.80,
+        "base_perimeter": 9.90,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "211.jpg"
+    },
+    {
+        "height"   : 6.50,
+        "perimeter": 5.50,
+        "base_perimeter": 6.50,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "213.jpg"
+    },
+    {
+        "height"   : 12.50,
+        "perimeter": 8.50,
+        "base_perimeter": 13.00,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "231.jpg"
+    },
+    {
+        "height"   : 10.00,
+        "perimeter": 7.00,
+        "base_perimeter": 12.00,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "233.jpg"
+    },
+    {
+        "height"   : 9.00,
+        "perimeter": 5.10,
+        "base_perimeter": 7.50,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "283.JPG"
+    },
+    {
+        "height"   : 6.00,
+        "perimeter": 7.40,
+        "base_perimeter": 12.70,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "363.JPG"
+    },
+    {
+        "height"   : 6.00,
+        "perimeter": 3.90,
+        "base_perimeter": 6.50,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "367.JPG"
+    },
+    {
+        "height"   : 7.50,
+        "perimeter": 4.90,
+        "base_perimeter": 5.20,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "377.JPG"
+    },
+    {
+        "height"   : 3.00,
+        "perimeter": 1.97,
+        "base_perimeter": 1.57,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-19_16-32_e2024059.jpg"
+    },
+    {
+        "height"   : 3.00,
+        "perimeter": 1.88,
+        "base_perimeter": 1.72,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-19_16-33_e2024059.jpg"
+    },
+    {
+        "height"   : 3.00,
+        "perimeter": 3.12,
+        "base_perimeter": 3.58,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-19_16-34_e2024059.jpg"
+    },
+    {
+        "height"   : 3.00,
+        "perimeter": 3.46,
+        "base_perimeter": 3.11,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-19_16-36_e2024059.jpg"
+    },
+    {
+        "height"   : 3.00,
+        "perimeter": 3.64,
+        "base_perimeter": 3.85,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-19_16-37_e2024059.jpg"
+    },
+    {
+        "height"   : 3.00,
+        "perimeter": 3.09,
+        "base_perimeter": 3.34,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-19_16-39_e2024059.jpg"
+    },
+    {
+        "height"   : 3.00,
+        "perimeter": 3.98,
+        "base_perimeter": 3.67,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-19_16-41_e2024059.jpg"
+    },
+    {
+        "height"   : 3.00,
+        "perimeter": 2.40,
+        "base_perimeter": 2.60,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-19_16-27_e2024125.jpg"
+    },
+    {
+        "height"   : 3.00,
+        "perimeter": 3.10,
+        "base_perimeter": 3.40,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-19_16-30_e2024125.jpg"
+    },
+    {
+        "height"   : 3.00,
+        "perimeter": 3.70,
+        "base_perimeter": 3.55,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-1-19_16-33_e2024125.jpg"
+    },
+        {
+        "height"   : 0.1,
+        "perimeter": 2.10,
+        "base_perimeter": 2.90,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2025-12-30_11-35_nt.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 2.10,
+        "base_perimeter": 5.80,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2025-12-30_11-38_nt.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 2.90,
+        "base_perimeter": 4.60,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2025-12-30_11-40_nt.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 2.60,
+        "base_perimeter": 4.60,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2025-12-30_11-44_nt.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 2.70,
+        "base_perimeter": 4.40,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2025-12-30_11-46_nt.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 2.10,
+        "base_perimeter": 3.70,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2025-12-30_11-50_nt.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 2.10,
+        "base_perimeter": 3.70,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2025-12-30_11-52_nt.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 2.60,
+        "base_perimeter": 3.10,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2025-12-30_11-54_nt.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 2.10,
+        "base_perimeter": 4.20,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2025-12-30_11-56_nt.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 4.10,
+        "base_perimeter": 8.60,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-03_17-26_lk.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 5.00,
+        "base_perimeter": 4.90,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-03_17-28_lk.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 3.00,
+        "base_perimeter": 4.50,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-03_17-29_lk.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 3.4,
+        "base_perimeter": 4.10,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-03_17-31_lk.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 4,
+        "base_perimeter": 5.80,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-03_17-32_lk.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 3.00,
+        "base_perimeter": 2.95,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-03_17-37_lk.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 2.70,
+        "base_perimeter": 3.80,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-03_17-39_lk.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 2.70,
+        "base_perimeter": 3.70,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-03_17-40_lk.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 8.30,
+        "base_perimeter": 17.3,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-03_17-42_lk.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 4.20,
+        "base_perimeter": 4.60,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-03_17-43_lk.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 2.70,
+        "base_perimeter": 3.80,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-03_17-44_lk.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 5.80,
+        "base_perimeter": 6.90,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-03_17-50_lk.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 2.30,
+        "base_perimeter": 4.60,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-03_17-54_lk.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 2.70,
+        "base_perimeter": 2.90,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-03_17-57_lk.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 4.00,
+        "base_perimeter": 7.20,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-03_18-07_lk.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 3.40,
+        "base_perimeter": 8.00,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-03_18-10_lk.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 2.70,
+        "base_perimeter": 5.40,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-03_18-14_lk.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 3.50,
+        "base_perimeter": 5.70,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-03_18-16_lk.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 4.60,
+        "base_perimeter": 7.30,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-03_18-17_lk.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 5.60,
+        "base_perimeter": 7.00,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-09_23-49_as.jpg"
+    },    {
+        "height"   : 0.1,
+        "perimeter": 4.40,
+        "base_perimeter": 5.90,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-09_23-57_as.jpg"
+    },    {
+        "height"   : 0.1,
+        "perimeter": 4.90,
+        "base_perimeter": 8.50,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-10_00-02_as.jpg"
+    },    {
+        "height"   : 0.1,
+        "perimeter": 4.00,
+        "base_perimeter": 6.00,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-10_00-05_as.jpg"
+    },    {
+        "height"   : 0.1,
+        "perimeter": 4.20,
+        "base_perimeter": 7.50,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-10_00-08_as.jpg"
+    },    {
+        "height"   : 0.1,
+        "perimeter": 3.70,
+        "base_perimeter": 5.30,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-10_00-11_as.jpg"
+    },    {
+        "height"   : 0.1,
+        "perimeter": 4.10,
+        "base_perimeter": 6.20,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-10_00-16_as.jpg"
+    },    {
+        "height"   : 0.1,
+        "perimeter": 7.00,
+        "base_perimeter": 10.20,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-10_00-20_as.jpg"
+    },    {
+        "height"   : 0.1,
+        "perimeter": 7.00,
+        "base_perimeter": 10.20,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-10_00-23_as.jpg"
+    },    {
+        "height"   : 0.1,
+        "perimeter": 4.40,
+        "base_perimeter": 7.70,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-10_00-27_as.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 3.00,
+        "base_perimeter": 4.00,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-10_00-30_as.jpg"
+    },
+    {
+        "height"   : 6.50,
+        "perimeter": 4.50,
+        "base_perimeter": 7.00,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-01-11_16-04_pk.jpg"
+    },
+    {
+        "height"   : 6.00,
+        "perimeter": 7.00,
+        "base_perimeter": 11.00,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-01-11_16-08_pk.jpg"
+    },
+    {
+        "height"   : 7.00,
+        "perimeter": 6.70,
+        "base_perimeter": 12.00,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-01-11_16-10_pk.jpg"
+    },
+    {
+        "height"   : 6.00,
+        "perimeter": 5.50,
+        "base_perimeter": 8.50,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-01-11_16-13_pk.jpg"
+    },
+    {
+        "height"   : 5.00,
+        "perimeter": 5.70,
+        "base_perimeter": 7.00,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-01-11_16-48_pk.jpg"
+    },
+    {
+        "height"   : 5.00,
+        "perimeter": 7.50,
+        "base_perimeter": 9.00,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-01-11_16-54_pk.jpg"
+    },
+    {
+        "height"   : 7.00,
+        "perimeter": 11.80,
+        "base_perimeter": 14.50,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-01-11_16-57_pk.jpg"
+    },
+    {
+        "height"   : 6.00,
+        "perimeter": 5.00,
+        "base_perimeter": 6.00,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-01-11_16-59_pk.jpg"
+    },
+    {
+        "height"   : 5.00,
+        "perimeter": 9.80,
+        "base_perimeter": 11.00,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-01-11_17-01_pk.jpg"
+    },
+    {
+        "height"   : 6.00,
+        "perimeter": 6.00,
+        "base_perimeter": 8.00,
+        "train_tasks": ["perimeter", "base_perimeter", "height"],
+        "image"    : "2026-01-11_17-04_pk.jpg"
+    },
+    {
+        "height"   : 1.30,
+        "perimeter": 3.00,
+        "base_perimeter": 2.85,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2026-01-11_18-12_mm.jpg"
+    },
+        {
+        "height"   : 0.1,
+        "perimeter": 2.03,
+        "base_perimeter": 1.95,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2025-12-07_10-43_e2024099_zoom_2.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 1.82,
+        "base_perimeter": 2.20,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2025-12-06_14-53_e2024099.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 2.13,
+        "base_perimeter": 2.04,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2025-12-07_10-45_e2024099.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 2.05,
+        "base_perimeter": 1.80,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2025-12-06_19-46_e2024099.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 1.98,
+        "base_perimeter": 1.91,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2025-12-07_10-49_e2024099.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 10.53,
+        "base_perimeter": 7.34,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2025-12-07_10-51_e2024099.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 1.88,
+        "base_perimeter": 1.95,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2025-12-07_10-52_e2024099.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 1.94,
+        "base_perimeter": 1.89,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2025-12-07_10-53_e2024099.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 3.42,
+        "base_perimeter": 2.65,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2025-12-07_10-41_e2024099.jpg"
+    },
+    {
+        "height"   : 0.1,
+        "perimeter": 2.03,
+        "base_perimeter": 1.95,
+        "train_tasks": ["perimeter", "base_perimeter", ""],
+        "image"    : "2025-12-07_10-43_e2024099.jpg"
+    }
+]

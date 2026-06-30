@@ -1,0 +1,282 @@
+[
+    {
+        "height"   : 7.0,
+        "perimeter": 9.1,
+        "base_perimeter": 13,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "31.JPG"
+    },
+    {
+        "height"   : 9.0,
+        "perimeter": 9.8,
+        "base_perimeter": 12.5,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "33.JPG"
+    },
+    {
+        "height"   : 7.0,
+        "perimeter": 10.3,
+        "base_perimeter": 10.3,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "34.JPG"
+    },
+    {
+        "height"   : 11,
+        "perimeter": 8.1,
+        "base_perimeter": 12.2,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "35.JPG"
+    },
+    {
+        "height"   : 7.5,
+        "perimeter": 9.7,
+        "base_perimeter": 12.5,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "36.JPG"
+    },
+    {
+        "height"   : 16,
+        "perimeter": 9.5,
+        "base_perimeter": 13,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "38.JPG"
+    },
+    {
+        "height"   : 16,
+        "perimeter": 9.5,
+        "base_perimeter": 14,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "39.JPG"
+    },
+    {
+        "height"   : 8.5,
+        "perimeter": 10.2,
+        "base_perimeter": 10.5,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "43.JPG"
+    },
+    {
+        "height"   : 17.5,
+        "perimeter": 9.15,
+        "base_perimeter": 12,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "46.JPG"
+    },
+    {
+        "height"   : 14,
+        "perimeter": 9.75,
+        "base_perimeter": 12.3,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "49.JPG"
+    },
+    {
+        "height"   : 10.5,
+        "perimeter": 8.5,
+        "base_perimeter": 11.67,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "50.JPG"
+    },
+    {
+        "height"   : 10.5,
+        "perimeter": 8.0,
+        "base_perimeter": 9.7,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "52.JPG"
+    },
+    {
+        "height"   : 10.0,
+        "perimeter": 9.0,
+        "base_perimeter": 11,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "54.JPG"
+    },
+    {
+        "height"   : 6.0,
+        "perimeter": 8.5,
+        "base_perimeter": 10.15,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "56.JPG"
+    },
+    {
+        "height"   : 9,
+        "perimeter": 9,
+        "base_perimeter": 14,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "74.JPG"
+    },
+    {
+        "height"   : 9.5,
+        "perimeter": 12.5,
+        "base_perimeter": 12.5,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "76.JPG"
+    },
+    {
+        "height"   : 5.50,
+        "perimeter": 7.50,
+        "base_perimeter": 9.50,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "104.JPG"
+    },
+    {
+        "height"   : 5.50,
+        "perimeter": 5.00,
+        "base_perimeter": 5.50,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "142.JPG"
+    },
+    {
+        "height"   : 8.00,
+        "perimeter": 7.45,
+        "base_perimeter": 11.40,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "160.JPG"
+    },
+    {
+        "height"   : 6.50,
+        "perimeter": 7.00,
+        "base_perimeter": 8.00,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "182.JPG"
+    },
+    {
+        "height"   : 6.00,
+        "perimeter": 8.20,
+        "base_perimeter": 12.10,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "198.JPG"
+    },
+    {
+        "height"   : 5.90,
+        "perimeter": 7.50,
+        "base_perimeter": 8.80,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "199.JPG"
+    },
+    {
+        "height"   : 5.00,
+        "perimeter": 5.40,
+        "base_perimeter": 8.20,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "202.JPG"
+    },
+    {
+        "height"   : 6.00,
+        "perimeter": 4.60,
+        "base_perimeter": 5.50,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "206.JPG"
+    },
+    {
+        "height"   : 6.50,
+        "perimeter": 6.80,
+        "base_perimeter": 9.90,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "211.jpg"
+    },
+    {
+        "height"   : 6.50,
+        "perimeter": 5.50,
+        "base_perimeter": 6.50,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "213.jpg"
+    },
+    {
+        "height"   : 8.00,
+        "perimeter": 7.10,
+        "base_perimeter": 9.00,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "229.JPG"
+    },
+    {
+        "height"   : 9.00,
+        "perimeter": 5.10,
+        "base_perimeter": 7.50,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "282.JPG"
+    },
+    {
+        "height"   : 0.85,
+        "perimeter": 1.1,
+        "base_perimeter": 2.6,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10003.jpeg"
+    },
+    {
+        "height"   : 0.70,
+        "perimeter": 2.40,
+        "base_perimeter": 2.55,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10011.jpeg"
+    },
+    {
+        "height"   : 1.15,
+        "perimeter": 2.80,
+        "base_perimeter": 3.40,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10021.jpeg"
+    },
+    {
+        "height"   : 1.15,
+        "perimeter": 2.80,
+        "base_perimeter": 3.40,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10022.jpeg"
+    },
+    {
+        "height"   : 0.95,
+        "perimeter": 3.10,
+        "base_perimeter": 3.70,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10031.jpeg"
+    },
+    {
+        "height"   : 0.95,
+        "perimeter": 3.10,
+        "base_perimeter": 3.70,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10032.jpeg"
+    },
+    {
+        "height"   : 1.05,
+        "perimeter": 1.70,
+        "base_perimeter": 4.00,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10041.jpeg"
+    },
+    {
+        "height"   : 1.05,
+        "perimeter": 1.70,
+        "base_perimeter": 4.00,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10042.jpeg"
+    },
+    {
+        "height"   : 0.70,
+        "perimeter": 3.80,
+        "base_perimeter": 4.00,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10052.jpeg"
+    },
+    {
+        "height"   : 0.70,
+        "perimeter": 3.80,
+        "base_perimeter": 4.00,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10053.jpeg"
+    },
+    {
+        "height"   : 0.70,
+        "perimeter": 3.80,
+        "base_perimeter": 4.00,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10054_zoom.jpeg"
+    },
+    {
+        "height"   : 0.70,
+        "perimeter": 3.80,
+        "base_perimeter": 4.00,
+        "train_tasks": ["height", "perimeter", "base_perimeter"],
+        "image"    : "10055_zoom.jpeg"
+    }
+]
